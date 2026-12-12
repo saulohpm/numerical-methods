@@ -100,7 +100,6 @@ def four(f: Callable, y0: float | NDArray[np.float64], t0: float, tf: float, n: 
     NumPy arrays, not Python lists.
     """
 
-
     if n < 1:
         raise ValueError("n must be higher than 0!")
 

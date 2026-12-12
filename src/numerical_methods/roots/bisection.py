@@ -1,4 +1,6 @@
-def calculate(f, a: float, b: float, error):
+from typing import Callable
+
+def calculate(f: Callable, a: float, b: float, error):
     """
     Finds a root of a continuous function using the bisection method.
 

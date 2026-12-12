@@ -1,7 +1,9 @@
+from typing import Callable
+#from scipy import integrate
+from ..integration.midpoint import integrate
 import numpy as np
-from scipy import integrate
 
-def approx_function(f, x, L = 1, n = 4):
+def approx_function(f: Callable, x, L = 1, n = 4):
     """
     Approximate f(x) using its Fourier series expansion on the interval
     [-L, L].
@@ -26,13 +28,16 @@ def approx_function(f, x, L = 1, n = 4):
         with n harmonics, matching the shape of x.
     """
     
-    a0 = 1 / L * integrate.quad(f, -L, L)[0]
+    a0 = 1 / L * integrate(f, -L, L)
 
     cn = lambda k, x: np.cos((k * np.pi * x) / L)
     sn = lambda k, x: np.sin((k * np.pi * x) / L)
 
-    an = lambda k: (1 / L) * integrate.quad(lambda x: f(x) * cn(k, x), -L, L)[0]
-    bn = lambda k: (1 / L) * integrate.quad(lambda x: f(x) * sn(k, x), -L, L)[0]
+    #an = lambda k: (1 / L) * integrate.quad(lambda x: f(x) * cn(k, x), -L, L)[0]
+    #bn = lambda k: (1 / L) * integrate.quad(lambda x: f(x) * sn(k, x), -L, L)[0]
+
+    an = lambda k: (1 / L) * integrate(lambda x: f(x) * cn(k, x), -L, L)
+    bn = lambda k: (1 / L) * integrate(lambda x: f(x) * sn(k, x), -L, L)
 
     def fn(x):
 

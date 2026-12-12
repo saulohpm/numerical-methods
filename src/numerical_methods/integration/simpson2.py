@@ -1,4 +1,6 @@
-def integrate(f, a: float, b: float, n: int = 100):
+from typing import Callable
+
+def integrate(f: Callable, a: float, b: float, n: int = 100):
     """
     Approximate the definite integral of a function using Simpson's 3/8 rule.
 

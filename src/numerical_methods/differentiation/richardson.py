@@ -1,6 +1,7 @@
+from typing import Callable
 from .finite_differences import central
 
-def calculate(f, x0: float, h: float):
+def calculate(f: Callable, x0: float, h: float):
     """
     Improves the accuracy of a numerical derivative using Richardson
     extrapolation on the central finite difference method.

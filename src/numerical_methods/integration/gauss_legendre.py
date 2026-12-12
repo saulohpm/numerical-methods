@@ -1,6 +1,7 @@
+from typing import Callable
 from numpy.polynomial.legendre import leggauss
 
-def integrate(f, a: float, b: float, n: int = 5):
+def integrate(f: Callable, a: float, b: float, n: int = 5):
     """
     Approximate the definite integral of a function using Gauss-Legendre
     quadrature.

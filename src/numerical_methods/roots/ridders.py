@@ -1,4 +1,6 @@
-def calculate(f, a: float, b: float, n: int, tolerance: float = 1e-6):
+from typing import Callable
+
+def calculate(f: Callable, a: float, b: float, n: int, tolerance: float = 1e-6):
     """
     Finds a root of a function using Ridders' method.
 

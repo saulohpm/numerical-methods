@@ -1,8 +1,9 @@
+from typing import Callable
+from ..differentiation import finite_differences as fn
 import math
 import sys
-from ..differentiation import finite_differences as fn
 
-def approx_function(f, x, a, n = 3, deltax = 1e-4):
+def approx_function(f: Callable, x, a, n = 3):
     """
     Approximate f(x) using its Taylor series expansion around the point a.
 
@@ -33,8 +34,8 @@ def approx_function(f, x, a, n = 3, deltax = 1e-4):
         derivatives = [f(a)]
 
         for i in range(1, n + 1):
-            deltax_new = EPS ** (1 / (i + 2))
-            derivatives.append(fn.central_nth(f, a, deltax_new, i))
+            deltax = EPS ** (1 / (i + 2))
+            derivatives.append(fn.central_nth(f, a, deltax, i))
 
         return derivatives
 

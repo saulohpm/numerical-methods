@@ -1,6 +1,7 @@
+from typing import Callable
 from ..differentiation import finite_differences as fn
 
-def calculate(f, x0: float, n: int, tolerance: float = 1e-6):
+def calculate(f: Callable, x0: float, n: int, tolerance: float = 1e-6):
     """
     Finds a root of a function using the Newton-Raphson method.
 

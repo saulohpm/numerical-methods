@@ -1,4 +1,6 @@
-def integrate(f, a: float, b: float, n : int = 256):
+from typing import Callable
+
+def integrate(f: Callable, a: float, b: float, n : int = 256):
     """
     Approximate the definite integral of a function using the composite
     trapezoidal rule.
