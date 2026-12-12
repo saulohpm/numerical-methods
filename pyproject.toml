@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "numerical-methods"
 description = "Educational Python solver for Numerical Analysis and Scientific Computing"
-version = "0.7.6"
+version = "0.7.7"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["numpy", "scipy", "matplotlib"]
