@@ -1,6 +1,5 @@
 from numerical_methods.integration.rectangle import integrate as rectangle
-from numerical_methods.integration.simpson1 import integrate as simpson1
-from numerical_methods.integration.simpson2 import integrate as simpson2
+from numerical_methods.integration.simpson import rule_1_3 as simpson1, rule_3_8 as simpson2
 from numerical_methods.integration.gauss_legendre import integrate as gauss_legendre
 from numerical_methods.integration import midpoint
 from numerical_methods.integration import trapezoidal

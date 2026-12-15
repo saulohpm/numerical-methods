@@ -1,9 +1,8 @@
 from typing import Callable
-#from scipy import integrate
 from ..integration.midpoint import integrate
 import numpy as np
 
-def approx_function(f: Callable, x, L = 1, n = 4):
+def approx_function(f: Callable, x: float | np.ndarray, L: float = 1, n: int = 4):
     """
     Approximate f(x) using its Fourier series expansion on the interval
     [-L, L].
@@ -12,8 +11,8 @@ def approx_function(f: Callable, x, L = 1, n = 4):
     ----------
     f : callable
         Periodic function to approximate. Must accept and return a float.
-    x : ndarray
-        Array of points (mesh), at which the Fourier series
+    x : float or ndarray
+        Point or array of points (mesh) at which the Fourier series
         approximation is evaluated.
     L : float, optional
         Half-period of the function, i.e. the function is approximated
@@ -32,9 +31,6 @@ def approx_function(f: Callable, x, L = 1, n = 4):
 
     cn = lambda k, x: np.cos((k * np.pi * x) / L)
     sn = lambda k, x: np.sin((k * np.pi * x) / L)
-
-    #an = lambda k: (1 / L) * integrate.quad(lambda x: f(x) * cn(k, x), -L, L)[0]
-    #bn = lambda k: (1 / L) * integrate.quad(lambda x: f(x) * sn(k, x), -L, L)[0]
 
     an = lambda k: (1 / L) * integrate(lambda x: f(x) * cn(k, x), -L, L)
     bn = lambda k: (1 / L) * integrate(lambda x: f(x) * sn(k, x), -L, L)

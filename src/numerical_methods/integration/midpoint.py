@@ -30,7 +30,7 @@ def integrate(f: Callable, a: float, b: float, n: int = 256):
 
     return h * soma
 
-def double_integrate(f, a: float, b: float, c: float, d: float, nx: int = 256, ny: int = 256):
+def double_integrate(f: Callable, a: float, b: float, c: float, d: float, nx: int = 256, ny: int = 256):
     """
     Approximate the definite integral of a two-dimensional function using the midpoint rule.
 
@@ -71,7 +71,7 @@ def double_integrate(f, a: float, b: float, c: float, d: float, nx: int = 256, n
 
     return soma * hx * hy
 
-def triple_integrate(g, a: float, b: float, c: float, d: float, e: float, f: float, nx: int = 256, ny: int = 256, nz: int = 256):
+def triple_integrate(g: Callable, a: float, b: float, c: float, d: float, e: float, f: float, nx: int = 256, ny: int = 256, nz: int = 256):
     """
     Approximate the definite integral of a three-dimensional function using the midpoint rule.
 

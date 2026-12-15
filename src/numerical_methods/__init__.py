@@ -71,8 +71,11 @@ from .integration.midpoint import (
     triple_integrate as midpoint_triple_integrate,
 )
 
-from .integration.simpson1 import integrate as simpson1_integrate
-from .integration.simpson2 import integrate as simpson2_integrate
+from .integration.simpson import (
+    rule_1_3 as simpson1_integrate,
+    rule_3_8 as simpson2_integrate
+)
+
 from .integration.monte_carlo import integrate as monte_carlo_integrate
 from .integration.gauss_legendre import integrate as gauss_legendre_integrate
 
@@ -141,7 +144,7 @@ from .utilities.plotter import plot_function
 # Package Metadata
 # ---------------------------------------------------------------------------
 
-__version__ = "0.7.8"
+__version__ = "0.7.9"
 
 # ---------------------------------------------------------------------------
 # Public API

@@ -32,7 +32,7 @@ def integrate(f: Callable, a: float, b: float, n : int = 256):
     
     return soma * h
 
-def double_integrate(f, a: float, b: float, c: float, d: float, nx: int = 256, ny: int = 256):
+def double_integrate(f: Callable, a: float, b: float, c: float, d: float, nx: int = 256, ny: int = 256):
     """
     Approximate the double integral of a two-dimensional function using the
     trapezoidal rule over a rectangular domain.

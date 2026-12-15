@@ -1,9 +1,10 @@
 from typing import Callable
 from ..differentiation import finite_differences as fn
 import math
+import numpy as np
 import sys
 
-def approx_function(f: Callable, x, a, n = 3):
+def approx_function(f: Callable, x: float | np.ndarray, a: float, n: int = 3):
     """
     Approximate f(x) using its Taylor series expansion around the point a.
 
@@ -18,8 +19,6 @@ def approx_function(f: Callable, x, a, n = 3):
         Point around which the function is expanded.
     n : int, optional
         Order (number of terms) of the Taylor series (default 3).
-    deltax : float, optional
-        Step size used to approximate each derivative (default 1e-4).
 
     Returns
     -------
