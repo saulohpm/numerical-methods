@@ -54,7 +54,7 @@ def test_objective_functions_mse():
     Qsim = [1.0, 2.0, 3.0]
     Qobs = [1.5, 2.5, 2.5]
 
-    result = objective_functions(Qsim, Qobs, N=3, type="mse")
+    result = objective_functions(Qsim, Qobs, type="mse")
     expected = ((0.5) ** 2 + (0.5) ** 2 + (0.5) ** 2) / 3
 
     assert abs(result - expected) < 1e-9
@@ -64,7 +64,7 @@ def test_objective_functions_rmse():
     Qsim = [1.0, 2.0, 3.0]
     Qobs = [1.5, 2.5, 2.5]
 
-    result = objective_functions(Qsim, Qobs, N=3, type="rmse")
+    result = objective_functions(Qsim, Qobs, type="rmse")
     expected_mse = ((0.5) ** 2 + (0.5) ** 2 + (0.5) ** 2) / 3
     expected = expected_mse ** 0.5
 
@@ -75,7 +75,7 @@ def test_objective_functions_mae():
     Qsim = [1.0, 2.0, 3.0]
     Qobs = [1.5, 2.5, 2.5]
 
-    result = objective_functions(Qsim, Qobs, N=3, type="mae")
+    result = objective_functions(Qsim, Qobs, type="mae")
     expected = (0.5 + 0.5 + 0.5) / 3
 
     assert abs(result - expected) < 1e-9
@@ -85,7 +85,7 @@ def test_objective_functions_mbe():
     Qsim = [1.0, 2.0, 3.0]
     Qobs = [1.5, 2.5, 2.5]
 
-    result = objective_functions(Qsim, Qobs, N=3, type="mbe")
+    result = objective_functions(Qsim, Qobs, type="mbe")
     expected = ((-0.5) + (-0.5) + (0.5)) / 3
 
     assert abs(result - expected) < 1e-9
@@ -96,4 +96,4 @@ def test_objective_functions_invalid_type_raises():
     Qobs = [1.5, 2.5, 2.5]
 
     with pytest.raises(ValueError):
-        objective_functions(Qsim, Qobs, N=3, type="not_a_metric")
+        objective_functions(Qsim, Qobs, type="not_a_metric")
