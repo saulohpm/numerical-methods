@@ -93,7 +93,7 @@ def objective_functions(Qsim: Sequence[float],
         return 1 / N * MSE
 
     elif type == "RMSE":
-        return objective_functions(Qsim, Qobs, N, "MSE") ** (0.5)
+        return objective_functions(Qsim, Qobs, "MSE") ** (0.5)
 
     elif type == "MAE":
         MAE = 0
