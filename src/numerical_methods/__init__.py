@@ -138,13 +138,13 @@ from .series.fourier import approx_function as fourier_approx
 # ---------------------------------------------------------------------------
 
 from .utilities.errors import error_calculate, objective_functions
-from .utilities.plotter import plot_function
+from .utilities.plotter import plot_function, plot_integral, plot_comparison
 
 # ---------------------------------------------------------------------------
 # Package Metadata
 # ---------------------------------------------------------------------------
 
-__version__ = "0.7.9"
+__version__ = "0.8.0"
 
 # ---------------------------------------------------------------------------
 # Public API
@@ -206,4 +206,6 @@ __all__ = [
 
     # Visualization
     "plot_function",
+    "plot_integral",
+    "plot_comparison"
 ]

@@ -3,9 +3,15 @@ requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "numerical-methods"
+name = "numerical-methods-edu"   # era "numerical-methods"
+keywords = ["numerical-analysis", "scientific-computing", "education"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Education",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
 description = "Educational Python solver for Numerical Analysis and Scientific Computing"
-version = "0.7.9"
+version = "0.8.0"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["numpy", "scipy", "matplotlib"]
@@ -14,9 +20,9 @@ license-files = ["LICENSE"]
 authors = [{name = "saulohpm"}]
 
 [project.urls]
-Homepage = "https://github.com/saulohpm/NumericalMethods"
-Repository = "https://github.com/saulohpm/NumericalMethods"
-Documentation = "https://github.com/saulohpm/NumericalMethods#readme"
+Homepage = "https://github.com/saulohpm/numerical-methods"
+Repository = "https://github.com/saulohpm/numerical-methods"
+Documentation = "https://github.com/saulohpm/numerical-methods#readme"
 
 [project.optional-dependencies]
 dev = ["pytest", "pytest-cov", "ruff"]
