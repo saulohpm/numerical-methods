@@ -11,7 +11,7 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Mathematics",
 ]
 description = "Educational Python solver for Numerical Analysis and Scientific Computing"
-version = "0.8.0"
+version = "0.8.3"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["numpy", "scipy", "matplotlib"]

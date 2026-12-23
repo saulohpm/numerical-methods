@@ -144,7 +144,7 @@ from .utilities.plotter import plot_function, plot_integral, plot_comparison
 # Package Metadata
 # ---------------------------------------------------------------------------
 
-__version__ = "0.8.0"
+__version__ = "0.8.3"
 
 # ---------------------------------------------------------------------------
 # Public API
